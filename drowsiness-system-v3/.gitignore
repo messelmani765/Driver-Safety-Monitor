@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+# Database, captures & local data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+server/logs/*.csv
+server/static/captures/*
+!server/static/captures/.gitkeep
+models/*.pt
+models/*.onnx
+models/*.engine
+.env
+.env.*
+*.apk
+
+# Flutter / Dart
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+.dart_tool/
+.packages
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Archives
+*.zip
+
